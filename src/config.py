@@ -92,7 +92,7 @@ DEFAULT_OVERWRITE = False  # If False, existing inference JSONs are skipped (res
 # -----------------------------------------------------------------------------
 TARGET_PROMPTS = {
     "disaster_response": [
-        "building",
+        "road",
     ],
 }
 
