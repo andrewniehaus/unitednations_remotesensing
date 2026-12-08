@@ -67,8 +67,8 @@ TORCH_DTYPE = torch.bfloat16 if torch.cuda.is_available() else torch.float32
 # -----------------------------------------------------------------------------
 # 3. GLOBAL TILING DEFAULTS
 # -----------------------------------------------------------------------------
-DEFAULT_TILE_SIZE = 768  # Pixel height/width for image patches; matches Florence-2's 768 x 768 input (was 512, see docs/performance_baseline.md)
-DEFAULT_STRIDE = 576     # Pixel step size (768 size with 576 stride gives 192px overlap, 25 %)
+DEFAULT_TILE_SIZE = 384  # Pixel height/width for image patches; matches Florence-2's 768 x 768 input (was 512, see docs/performance_baseline.md)
+DEFAULT_STRIDE = 288     # Pixel step size (768 size with 576 stride gives 192px overlap, 25 %)
 DEFAULT_CRS = "EPSG:4326"  # Fallback spatial reference system
 
 # Array Normalization Parameters
@@ -92,7 +92,7 @@ DEFAULT_OVERWRITE = False  # If False, existing inference JSONs are skipped (res
 # -----------------------------------------------------------------------------
 TARGET_PROMPTS = {
     "disaster_response": [
-        "sand",
+        "building",
     ],
 }
 
